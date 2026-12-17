@@ -9,7 +9,7 @@
 在酒馆助手里新建一个脚本，内容只留这一行：
 
 ```js
-import 'https://cdn.jsdelivr.net/gh/KingsonYxm/astaria-chronicles@v1.0.1/astaria-chronicles.js'
+import 'https://cdn.jsdelivr.net/gh/KingsonYxm/astaria-chronicles@v1.0.2/astaria-chronicles.js'
 ```
 
 保存后刷新酒馆。jsDelivr 若在国内较慢，把 `cdn.jsdelivr.net` 换成 `testingcf.jsdelivr.net`。以后出新版本时，把链接里的版本号换成新的。
