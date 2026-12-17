@@ -2,14 +2,14 @@
 
 给《命定之诗与黄昏之歌 v4.3@Daymoon》用的酒馆助手脚本。启用后聊天页左下角出现一枚书徽，点开只显示这一本书：快讯、留言板、午后茶会。点栏目可看附注，并记下强制推进、强制替换或套用候补。指令在下一轮正常对话里结算，不会往输入框里塞提示词。
 
-脚本本身不含世界书。聊天角色还需要已经装好这两条新闻条目（`[mvu_update]新闻线索`、`[mvu_plot]新闻线索`，规则 v2.15），以及 MVU 和对应的提示词模板。只对这个角色启用，不要开全局。
+脚本本身不含世界书。聊天角色还需要已经装好这两条新闻条目（`[mvu_update]新闻线索`、`[mvu_plot]新闻线索`，与脚本同一版本），以及 MVU 和对应的提示词模板。只对这个角色启用，不要开全局。
 
 ## 安装
 
 在酒馆助手里新建一个脚本，内容只留这一行：
 
 ```js
-import 'https://cdn.jsdelivr.net/gh/KingsonYxm/astaria-chronicles@v1.0.3/astaria-chronicles.js'
+import 'https://cdn.jsdelivr.net/gh/KingsonYxm/astaria-chronicles@v1.0.4/astaria-chronicles.js'
 ```
 
 保存后刷新酒馆。jsDelivr 若在国内较慢，把 `cdn.jsdelivr.net` 换成 `testingcf.jsdelivr.net`。以后出新版本时，把链接里的版本号换成新的。
