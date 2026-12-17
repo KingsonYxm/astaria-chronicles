@@ -9,11 +9,11 @@
 在酒馆助手里新建一个脚本，内容只留这一行：
 
 ```js
-import 'https://cdn.jsdelivr.net/gh/KingsonYxm/astaria-chronicles@v1.0.2/astaria-chronicles.js'
+import 'https://cdn.jsdelivr.net/gh/KingsonYxm/astaria-chronicles@v1.0.3/astaria-chronicles.js'
 ```
 
 保存后刷新酒馆。jsDelivr 若在国内较慢，把 `cdn.jsdelivr.net` 换成 `testingcf.jsdelivr.net`。以后出新版本时，把链接里的版本号换成新的。
 
 ## 它会改什么
 
-只在最新一层楼的 `事件.新闻线索.待执行指令` 上写入或清除一条指令。不改新闻正文、经过、命运点数、世界书和预设。每轮只保留一条指令；点数够不够、候补是否过期，由下一轮世界书规则判定，不够则不扣点并写明原因。
+只在最新一层楼的 `事件.新闻线索.待执行指令` 上写入或清除一条指令。同一条线索的正文换过之后，把上一楼的正文追加进该编号的 `经过`。不改新闻正文、命运点数、世界书和预设。每轮只保留一条指令；点数够不够、候补是否过期，由下一轮世界书规则判定，不够则不扣点并写明原因。
